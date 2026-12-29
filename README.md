@@ -25,5 +25,5 @@ Bye!
 ## How it works
 
 - Each operation is its own function.
-- `get_number` keeps asking until you type a real number, so a typo doesn't crash the program.
+- `get_number` keeps asking until you type a number, so a typo doesn't crash the program.
 - Dividing by zero shows a message instead of an error.
